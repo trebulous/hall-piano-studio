@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Hall Piano Studio</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="{{ '/' | relative_url }}">
+      <img
+        src="{{ '/assets/images/piano-logo.jpeg' | relative_url }}"
+        alt="Hall Piano Studio"
+        class="studio-logo">
+    </a>
+
+    <h1>Hall Piano Studio</h1>
+
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/piano-lessons/' | relative_url }}">Piano Lessons</a>
+      <a href="{{ '/past-performances/' | relative_url }}">Past Performances</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>Hall Piano Studio</p>
+  </footer>
+</body>
+</html>
