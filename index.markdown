@@ -5,7 +5,7 @@
 layout: default
 ---
 
-<img src="{{ '/assets/images/piano-homepage.jpeg' | relative_url }}"
+<img src="/assets/images/piano-homepage.jpeg"
      alt="Piano keyboard"
      class="home-image">
 
